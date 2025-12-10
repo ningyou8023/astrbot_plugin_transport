@@ -1,0 +1,62 @@
+{
+  "api_key": {
+    "description": "全局API密钥",
+    "type": "string",
+    "hint": "统一密钥，所有接口共享（请到柠柚API https://api.nycnm.cn 注册账号获取）",
+    "default": ""
+  },
+  "chezhan_api_url": {
+    "description": "车站查询API地址",
+    "type": "string",
+    "hint": "车站查询API的完整URL地址",
+    "obvious_hint": true,
+    "default": "https://api.nycnm.cn/API/chezhan_dp.php"
+  },
+  "chezhan_type": {
+    "description": "车站查询返回格式",
+    "type": "string",
+    "hint": "支持 text/image，默认 image",
+    "options": ["text", "image"],
+    "default": "image"
+  },
+  "ditie_api_url": {
+    "description": "地铁查询API地址",
+    "type": "string",
+    "hint": "地铁换乘查询API的完整URL地址",
+    "obvious_hint": true,
+    "default": "https://api.nycnm.cn/API/ditie.php"
+  },
+  "ditie_type": {
+    "description": "地铁查询返回格式",
+    "type": "string",
+    "options": ["text", "image"],
+    "hint": "API返回数据的格式，可选值：text、image",
+    "default": "image"
+  },
+  "ditie_hh": {
+    "description": "地铁查询换行符",
+    "type": "string",
+    "hint": "仅 text 格式生效，API返回文本中使用的换行符",
+    "default": "\\n"
+  },
+  "jipiao_api_url": {
+    "description": "机票查询API地址",
+    "type": "string",
+    "hint": "最低机票查询API的完整URL地址",
+    "obvious_hint": true,
+    "default": "https://api.nycnm.cn/API/zuidijipiao.php"
+  },
+  "jipiao_type": {
+    "description": "机票查询返回格式",
+    "type": "string",
+    "options": ["text", "image"],
+    "hint": "API返回数据的格式，可选值：text、image",
+    "default": "image"
+  },
+  "timeout": {
+    "description": "API请求超时时间(秒)",
+    "type": "int",
+    "hint": "网络请求的超时时间，单位为秒",
+    "default": 30
+  }
+}

@@ -1,0 +1,5 @@
+name: astrbot_plugin_transport
+desc: 综合交通查询插件，支持车站大屏信息查询、地铁换乘路线查询和最低机票查询。
+version: v1.0.1
+author: 柠柚
+repo: https://github.com/ningyou8023/astrbot_plugin_transport
