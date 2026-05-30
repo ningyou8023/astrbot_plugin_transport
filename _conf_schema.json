@@ -10,7 +10,7 @@
     "type": "string",
     "hint": "车站查询API的完整URL地址",
     "obvious_hint": true,
-    "default": "https://api.nycnm.cn/API/chezhan_dp.php"
+    "default": "https://api.nycnm.cn/api/v2/chezhan_dp"
   },
   "chezhan_type": {
     "description": "车站查询返回格式",
@@ -24,7 +24,7 @@
     "type": "string",
     "hint": "地铁换乘查询API的完整URL地址",
     "obvious_hint": true,
-    "default": "https://api.nycnm.cn/API/ditie.php"
+    "default": "https://api.nycnm.cn/api/v2/ditie"
   },
   "ditie_type": {
     "description": "地铁查询返回格式",
@@ -44,7 +44,7 @@
     "type": "string",
     "hint": "最低机票查询API的完整URL地址",
     "obvious_hint": true,
-    "default": "https://api.nycnm.cn/API/zuidijipiao.php"
+    "default": "https://api.nycnm.cn/api/v2/zuidijjipiao"
   },
   "jipiao_type": {
     "description": "机票查询返回格式",

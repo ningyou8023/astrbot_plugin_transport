@@ -28,7 +28,7 @@ LABEL_COLOR = (105, 105, 105)
     "astrbot_plugin_transport",
     "柠柚",
     "综合交通查询插件，支持车站大屏信息查询和地铁换乘路线查询",
-    "1.0.1",
+    "1.0.2",
 )
 class TransportPlugin(Star):
     """
@@ -40,16 +40,16 @@ class TransportPlugin(Star):
         self.config = config
         
         # 车站配置
-        self.chezhan_api_url = getattr(config, "chezhan_api_url", "https://api.nycnm.cn/API/chezhan_dp.php")
+        self.chezhan_api_url = getattr(config, "chezhan_api_url", "https://api.nycnm.cn/api/v2/chezhan_dp")
         self.chezhan_type = getattr(config, "chezhan_type", "image")
         
         # 地铁配置
-        self.ditie_api_url = getattr(config, "ditie_api_url", "https://api.nycnm.cn/API/ditie.php")
+        self.ditie_api_url = getattr(config, "ditie_api_url", "https://api.nycnm.cn/api/v2/ditie")
         self.ditie_type = getattr(config, "ditie_type", "image")
         self.ditie_hh = getattr(config, "ditie_hh", "\\n")
         
         # 机票配置
-        self.jipiao_api_url = getattr(config, "jipiao_api_url", "https://api.nycnm.cn/API/zuidijipiao.php")
+        self.jipiao_api_url = getattr(config, "jipiao_api_url", "https://api.nycnm.cn/api/v2/zuidijjipiao")
         self.jipiao_type = getattr(config, "jipiao_type", "image")
         
         # 通用配置

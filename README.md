@@ -23,14 +23,14 @@
 - `api_key`：全局统一 API 密钥，所有接口共享（请到柠柚API https://api.nycnm.cn 注册账号获取）
 - `timeout`：API请求超时时间，单位秒（默认 30）
 
-- `chezhan_api_url`：车站查询接口地址（默认 `https://api.nycnm.cn/API/chezhan_dp.php`）
+- `chezhan_api_url`：车站查询接口地址（默认 `https://api.nycnm.cn/api/v2/chezhan_dp`）
 - `chezhan_type`：车站查询返回格式，`text|image`（默认 `image`）
 
-- `ditie_api_url`：地铁查询接口地址（默认 `https://api.nycnm.cn/API/ditie.php`）
+- `ditie_api_url`：地铁查询接口地址（默认 `https://api.nycnm.cn/api/v2/ditie`）
 - `ditie_type`：地铁查询返回格式，`text|image`（默认 `image`）
 - `ditie_hh`：地铁查询文本换行符（仅 text 模式生效，默认 `\n`）
 
-- `jipiao_api_url`：机票查询接口地址（默认 `https://api.nycnm.cn/API/zuidijipiao.php`）
+- `jipiao_api_url`：机票查询接口地址（默认 `https://api.nycnm.cn/api/v2/zuidijjipiao`）
 - `jipiao_type`：机票查询返回格式，`text|image`（默认 `image`）
 
 ## 依赖
